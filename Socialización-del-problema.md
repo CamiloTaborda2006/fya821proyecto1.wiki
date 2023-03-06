@@ -1,0 +1,1 @@
+Socialización del problema
